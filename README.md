@@ -1,2 +1,3 @@
-# suttons-bay-snow-shoveling
-Suttons Bay Snow Shoveling — built by phone with ringler-code
+# Suttons Bay Snow Shoveling
+
+Built by phone with [ringler-code](https://ringler.io/code). Live at https://suttons-bay-snow-shoveling.idelbug.com/

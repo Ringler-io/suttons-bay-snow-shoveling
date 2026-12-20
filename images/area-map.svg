@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="520" viewBox="0 0 560 520" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrated service area map</title>
+  <desc id="desc">A friendly, not-to-scale map showing two highlighted service areas: downtown Suttons Bay and the area around the school, beside the bay.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="560" height="520" rx="32"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c4a58"/>
+      <stop offset="1" stop-color="#143743"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#327588"/>
+      <stop offset="1" stop-color="#235b6c"/>
+    </linearGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#071b24" flood-opacity=".35"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="560" height="520" fill="url(#bg)"/>
+
+    <!-- subtle land texture -->
+    <g fill="none" stroke="#2c6372" stroke-width="2" opacity=".55">
+      <path d="M0 120 C80 100 130 140 210 120 C290 100 340 130 430 112"/>
+      <path d="M0 390 C70 372 150 404 220 396 C300 386 350 420 448 402"/>
+      <path d="M0 250 C50 236 100 256 150 246"/>
+    </g>
+
+    <!-- the bay -->
+    <path d="M560 0 L560 520 L430 520 C468 470 438 420 468 372 C500 322 480 268 510 222 C532 186 508 134 530 94 C546 64 538 28 560 0 Z" fill="url(#water)"/>
+    <path d="M560 0 L560 520 L430 520 C468 470 438 420 468 372 C500 322 480 268 510 222 C532 186 508 134 530 94 C546 64 538 28 560 0 Z" fill="none" stroke="#8fc3cd" stroke-width="5" opacity=".5"/>
+    <g fill="none" stroke="#b7e0e6" stroke-linecap="round" opacity=".38">
+      <path d="M500 60 C512 52 524 64 540 56" stroke-width="4"/>
+      <path d="M516 150 C530 142 540 154 554 146" stroke-width="4"/>
+      <path d="M492 280 C508 272 522 286 540 278" stroke-width="4"/>
+      <path d="M474 398 C490 390 506 404 526 396" stroke-width="4"/>
+      <path d="M470 466 C488 458 504 472 524 464" stroke-width="4"/>
+    </g>
+    <text x="536" y="344" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="21" fill="#d9f0f3" text-anchor="middle" transform="rotate(90 536 344)" opacity=".8">Suttons Bay</text>
+
+    <!-- roads -->
+    <g fill="none" stroke="#8eb9c3" stroke-width="5" stroke-linecap="round" opacity=".32">
+      <path d="M24 58 C110 70 138 124 160 196 C178 256 154 300 176 356 C194 404 260 440 330 448"/>
+      <path d="M58 448 C104 386 128 330 166 282 C222 214 292 188 372 152 C410 136 448 118 476 96"/>
+      <path d="M254 44 C262 96 320 112 374 148"/>
+      <path d="M50 196 C98 188 130 204 166 220"/>
+    </g>
+    <g fill="none" stroke="#ffd58b" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 13" opacity=".7">
+      <path d="M58 448 C104 386 128 330 166 282 C222 214 292 188 372 152 C410 136 448 118 476 96"/>
+      <path d="M254 44 C262 96 320 112 374 148"/>
+    </g>
+
+    <!-- zone: around the school -->
+    <ellipse cx="370" cy="168" rx="132" ry="94" fill="#a9e0ea" fill-opacity=".12" stroke="#a9e0ea" stroke-width="3" stroke-dasharray="3 10" stroke-linecap="round"/>
+
+    <!-- zone: downtown -->
+    <ellipse cx="162" cy="316" rx="142" ry="98" fill="#ffb55e" fill-opacity=".13" stroke="#ffb55e" stroke-width="3" stroke-dasharray="3 10" stroke-linecap="round"/>
+
+    <!-- small pines -->
+    <g fill="#0f2f3a" opacity=".9">
+      <path d="M74 232 L86 198 L98 232 Z"/>
+      <path d="M94 238 L108 196 L122 238 Z"/>
+      <path d="M38 246 L48 218 L58 246 Z"/>
+      <path d="M300 468 L312 436 L324 468 Z"/>
+      <path d="M322 472 L332 446 L342 472 Z"/>
+      <path d="M212 66 L222 40 L232 66 Z"/>
+    </g>
+    <g fill="#eaf6f8" opacity=".85">
+      <path d="M86 205 L86 198 L92 208 C90 211 87 209 86 205 Z"/>
+      <path d="M108 204 L108 196 L115 208 C112 211 109 209 108 204 Z"/>
+      <path d="M312 443 L312 436 L318 446 C316 449 313 447 312 443 Z"/>
+    </g>
+
+    <!-- snow dots -->
+    <g fill="#ffffff">
+      <circle cx="118" cy="96" r="3.5" opacity=".55"/>
+      <circle cx="196" cy="152" r="2.5" opacity=".5"/>
+      <circle cx="292" cy="286" r="3" opacity=".45"/>
+      <circle cx="388" cy="346" r="2.5" opacity=".45"/>
+      <circle cx="70" cy="360" r="2.5" opacity=".5"/>
+      <circle cx="262" cy="404" r="3" opacity=".45"/>
+      <circle cx="332" cy="88" r="2.5" opacity=".5"/>
+      <circle cx="450" cy="218" r="2.5" opacity=".5"/>
+      <circle cx="224" cy="252" r="2.2" opacity=".45"/>
+    </g>
+
+    <!-- compass -->
+    <g transform="translate(60 62)">
+      <circle r="27" fill="#0f2f3a" fill-opacity=".45" stroke="#d7eaee" stroke-opacity=".4" stroke-width="2"/>
+      <path d="M0 -16 L6 4 L0 0 L-6 4 Z" fill="#ffb55e"/>
+      <path d="M0 16 L6 4 L0 0 L-6 4 Z" fill="#d7eaee" opacity=".55"/>
+      <text x="0" y="-32" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#e8f4f6" text-anchor="middle">N</text>
+    </g>
+
+    <!-- downtown pin + label -->
+    <g filter="url(#softShadow)">
+      <rect x="50" y="356" width="240" height="46" rx="23" fill="#fffaf1"/>
+      <circle cx="170" cy="300" r="38" fill="#ffb55e" stroke="#fffaf1" stroke-width="6"/>
+      <path d="M170 338 L184 352 L156 352 Z" fill="#ffb55e"/>
+    </g>
+    <text x="170" y="385" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#143541" text-anchor="middle">Downtown Suttons Bay</text>
+    <!-- storefront icon -->
+    <g transform="translate(170 300)" fill="none" stroke="#143541" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-18 -4 L-14 -15 L14 -15 L18 -4 Z" fill="#143541" fill-opacity=".12"/>
+      <path d="M-18 -4 C-18 1 -12 1 -12 -4 C-12 1 -6 1 -6 -4 C-6 1 0 1 0 -4 C0 1 6 1 6 -4 C6 1 12 1 12 -4 C12 1 18 1 18 -4"/>
+      <path d="M-15 -4 L-15 15 L15 15 L15 -4"/>
+      <path d="M-5 15 L-5 5 L5 5 L5 15"/>
+    </g>
+
+    <!-- school pin + label -->
+    <g filter="url(#softShadow)">
+      <rect x="256" y="204" width="226" height="46" rx="23" fill="#fffaf1"/>
+      <circle cx="370" cy="150" r="38" fill="#cdeef4" stroke="#fffaf1" stroke-width="6"/>
+      <path d="M370 188 L384 202 L356 202 Z" fill="#cdeef4"/>
+    </g>
+    <text x="370" y="233" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#143541" text-anchor="middle">Around the school</text>
+    <!-- schoolhouse icon -->
+    <g transform="translate(370 150)" fill="none" stroke="#143541" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-19 -3 L0 -16 L19 -3"/>
+      <path d="M-15 -3 L-15 16 L15 16 L15 -3" fill="#143541" fill-opacity=".1"/>
+      <path d="M-4 16 L-4 4 L4 4 L4 16"/>
+      <path d="M0 -16 L0 -25 L9 -22 L0 -19"/>
+      <path d="M-10 4 L-10 9 M10 4 L10 9"/>
+    </g>
+
+    <!-- note -->
+    <text x="30" y="496" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#b9d5db">Illustrated map · not to scale</text>
+  </g>
+</svg>

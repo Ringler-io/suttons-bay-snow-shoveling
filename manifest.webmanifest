@@ -1,0 +1,18 @@
+{
+  "name": "Suttons Bay Snow Shoveling",
+  "short_name": "SB Snow",
+  "description": "Friendly neighborhood snow shoveling in Suttons Bay, Michigan: driveways, walkways, and front steps downtown and around the school.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f5ef",
+  "theme_color": "#0c2533",
+  "icons": [
+    {
+      "src": "images/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

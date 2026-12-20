@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Suttons Bay Snow Shoveling — fresh snow? Consider it cleared.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c2533"/>
+      <stop offset=".55" stop-color="#143c4b"/>
+      <stop offset="1" stop-color="#1f5663"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffe9b8" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#ffe9b8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbfdfd"/>
+      <stop offset="1" stop-color="#cfe4ea"/>
+    </linearGradient>
+    <clipPath id="scene"><rect x="760" y="92" width="380" height="446" rx="34"/></clipPath>
+    <linearGradient id="sceneSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b2230"/>
+      <stop offset="1" stop-color="#2c6b78"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1010" cy="200" r="260" fill="#ffb55e" opacity=".07"/>
+  <circle cx="160" cy="560" r="220" fill="#7fc4d0" opacity=".08"/>
+
+  <!-- snow specks -->
+  <g fill="#ffffff">
+    <circle cx="700" cy="74" r="4" opacity=".6"/>
+    <circle cx="1136" cy="54" r="3" opacity=".55"/>
+    <circle cx="660" cy="300" r="3" opacity=".45"/>
+    <circle cx="722" cy="520" r="4" opacity=".4"/>
+    <circle cx="1130" cy="580" r="3" opacity=".5"/>
+    <circle cx="840" cy="430" r="3" opacity=".45"/>
+    <circle cx="760" cy="580" r="2.5" opacity=".45"/>
+    <circle cx="1160" cy="380" r="2.5" opacity=".45"/>
+  </g>
+
+  <!-- brand row -->
+  <g transform="translate(72 62)">
+    <rect width="54" height="54" rx="16" fill="#ffb55e"/>
+    <g transform="translate(27 27)" stroke="#12303e" stroke-width="3.4" stroke-linecap="round" fill="none">
+      <g><path d="M0 0V-15 M0 -10 L-5 -15 M0 -10 L5 -15"/></g>
+      <g transform="rotate(60)"><path d="M0 0V-15 M0 -10 L-5 -15 M0 -10 L5 -15"/></g>
+      <g transform="rotate(120)"><path d="M0 0V-15 M0 -10 L-5 -15 M0 -10 L5 -15"/></g>
+      <g transform="rotate(180)"><path d="M0 0V-15 M0 -10 L-5 -15 M0 -10 L5 -15"/></g>
+      <g transform="rotate(240)"><path d="M0 0V-15 M0 -10 L-5 -15 M0 -10 L5 -15"/></g>
+      <g transform="rotate(300)"><path d="M0 0V-15 M0 -10 L-5 -15 M0 -10 L5 -15"/></g>
+    </g>
+    <text x="74" y="25" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="4" fill="#ffd38a">SUTTONS BAY, MICHIGAN</text>
+    <text x="74" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#f7f4ee">Suttons Bay Snow Shoveling</text>
+  </g>
+
+  <!-- mini winter scene, top right -->
+  <svg x="894" y="46" width="224" height="264" viewBox="760 92 380 446" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g clip-path="url(#scene)">
+      <rect x="760" y="92" width="380" height="446" fill="url(#sceneSky)"/>
+      <circle cx="1040" cy="182" r="94" fill="url(#moonGlow)"/>
+      <circle cx="1040" cy="182" r="35" fill="#fff3d2"/>
+      <path d="M760 360 C830 330 900 350 960 338 C1030 324 1080 346 1140 334 L1140 538 L760 538 Z" fill="#255b68"/>
+      <path d="M760 392 C840 372 910 392 990 380 C1060 370 1100 386 1140 378 L1140 538 L760 538 Z" fill="#1b4956"/>
+      <!-- pines -->
+      <g fill="#103541">
+        <path d="M804 402 L828 338 L852 402 Z"/>
+        <path d="M838 410 L866 326 L894 410 Z"/>
+        <path d="M1076 414 L1102 348 L1128 414 Z"/>
+      </g>
+      <g fill="#f3fafb">
+        <path d="M854 350 L866 326 L878 350 C872 358 860 358 854 350 Z"/>
+        <path d="M1090 360 L1102 348 L1114 360 C1108 368 1096 368 1090 360 Z"/>
+      </g>
+      <!-- snowbank -->
+      <path d="M760 434 C830 414 900 436 970 446 C1040 456 1090 432 1140 440 L1140 538 L760 538 Z" fill="url(#snow)"/>
+      <!-- house -->
+      <g>
+        <rect x="934" y="368" width="16" height="54" rx="2" fill="#8d4335"/>
+        <path d="M930 368 C932 360 940 358 944 360 C950 358 956 362 956 368 Z" fill="#f8fcfc"/>
+        <path d="M886 428 L950 374 L1016 428 Z" fill="#f8fcfc"/>
+        <rect x="890" y="426" width="112" height="72" rx="3" fill="#a84c3a"/>
+        <rect x="974" y="426" width="28" height="72" rx="3" fill="#8c3d31"/>
+        <rect x="884" y="420" width="124" height="10" rx="5" fill="#f8fcfc"/>
+        <rect x="904" y="446" width="28" height="28" rx="4" fill="#ffd58b"/>
+        <path d="M918 446V474 M904 460H932" stroke="#7c362b" stroke-width="3"/>
+        <rect x="948" y="446" width="24" height="28" rx="4" fill="#ffd58b"/>
+        <path d="M960 446V474 M948 460H972" stroke="#7c362b" stroke-width="3"/>
+        <rect x="932" y="460" width="22" height="38" rx="3" fill="#1d3b46"/>
+        <circle cx="949" cy="482" r="2.2" fill="#ffd58b"/>
+      </g>
+      <!-- shovel -->
+      <g transform="rotate(12 1072 478)">
+        <path d="M1072 362 V476" stroke="#e3a25a" stroke-width="12" stroke-linecap="round"/>
+        <path d="M1048 352 C1050 338 1062 332 1072 332 C1082 332 1094 338 1096 352 L1096 362 C1096 372 1082 378 1072 378 C1062 378 1048 372 1048 362 Z" fill="#e0a25a"/>
+        <path d="M1052 472 C1052 462 1062 456 1072 456 C1082 456 1092 462 1092 472 L1102 502 C1104 520 1090 536 1072 536 C1054 536 1040 520 1042 502 Z" fill="#cfe4ea"/>
+        <path d="M1052 472 C1052 462 1062 456 1072 456 C1082 456 1092 462 1092 472" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+      </g>
+      <!-- snowflakes -->
+      <g fill="#ffffff">
+        <circle cx="820" cy="150" r="4" opacity=".8"/>
+        <circle cx="902" cy="214" r="3" opacity=".7"/>
+        <circle cx="980" cy="124" r="3" opacity=".65"/>
+        <circle cx="1108" cy="262" r="3.5" opacity=".7"/>
+        <circle cx="800" cy="284" r="3" opacity=".6"/>
+        <circle cx="1086" cy="112" r="2.5" opacity=".65"/>
+      </g>
+    </g>
+  </svg>
+  <rect x="894" y="46" width="224" height="264" rx="20" fill="none" stroke="#fffaf1" stroke-width="5"/>
+
+  <!-- headline -->
+  <text x="72" y="286" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="90" letter-spacing="-3" fill="#f8f5ef">Fresh snow?</text>
+  <text x="72" y="376" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="72" letter-spacing="-2.5" fill="#ffd38a">Consider it cleared.</text>
+
+  <!-- service line -->
+  <g transform="translate(72 430)">
+    <rect width="612" height="62" rx="31" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".16" stroke-width="2"/>
+    <circle cx="34" cy="31" r="6" fill="#ffb55e"/>
+    <text x="54" y="39" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#e6f1f4">Driveways, walkways &amp; front steps</text>
+  </g>
+  <text x="74" y="550" font-family="Helvetica, Arial, sans-serif" font-size="23" fill="#b9d5db">Downtown Suttons Bay &amp; around the school</text>
+
+  <!-- decorative snowflake, bottom right -->
+  <g transform="translate(1024 488)" stroke="#ffb55e" stroke-opacity=".22" stroke-width="10" stroke-linecap="round" fill="none">
+    <g><path d="M0 0V-78"/><path d="M0 -54 L-20 -74 M0 -54 L20 -74"/></g>
+    <g transform="rotate(60)"><path d="M0 0V-78"/><path d="M0 -54 L-20 -74 M0 -54 L20 -74"/></g>
+    <g transform="rotate(120)"><path d="M0 0V-78"/><path d="M0 -54 L-20 -74 M0 -54 L20 -74"/></g>
+    <g transform="rotate(180)"><path d="M0 0V-78"/><path d="M0 -54 L-20 -74 M0 -54 L20 -74"/></g>
+    <g transform="rotate(240)"><path d="M0 0V-78"/><path d="M0 -54 L-20 -74 M0 -54 L20 -74"/></g>
+    <g transform="rotate(300)"><path d="M0 0V-78"/><path d="M0 -54 L-20 -74 M0 -54 L20 -74"/></g>
+  </g>
+  <circle cx="1024" cy="488" r="9" fill="#ffb55e" fill-opacity=".3"/>
+</svg>
